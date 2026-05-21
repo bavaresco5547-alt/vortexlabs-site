@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="google-site-verification" content="E3ZxwaxI_4ZpIerG7YG_hGfx_e36x7hHGQadAmi0cHg" />
+
+<meta name="description" content="Desenvolvimento de sistemas premium, ERPs, SaaS, automações, Open Finance e inteligência artificial para empresas modernas.">
+
+<meta name="keywords" content="ERP, SaaS, sistema para clínica, sistema para tatuagem, automação empresarial, Open Finance, inteligência artificial">
+
+<meta name="author" content="Arthur Bavaresco">
+
+<meta property="og:title" content="VORTEX LABS • Premium Systems">
+
+<meta property="og:description" content="Sistemas modernos para empresas que querem liderar o futuro.">
+
+<meta property="og:type" content="website">
+
+<title>VORTEX LABS • Premium Systems</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- GOOGLE ANALYTICS -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JWYHV3EN35"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag(){
+dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+
+gtag('config', 'G-JWYHV3EN35');
+</script>
+
+<!-- MICROSOFT CLARITY -->
+
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "wumjqloyke");
+</script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* BACKGROUND */
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top left, rgba(88,101,242,0.18), transparent 25%),
+radial-gradient(circle at bottom right, rgba(0,255,200,0.14), transparent 25%),
+radial-gradient(circle at center, rgba(255,255,255,0.03), transparent 40%),
+#050505;
+z-index:-2;
+}
+
+.grid-bg{
+position:fixed;
+width:100%;
+height:100%;
+background-image:
+linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+background-size:50px 50px;
+z-index:-1;
+opacity:.25;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+z-index:999;
+backdrop-filter:blur(20px);
+background:rgba(5,5,5,0.75);
+border-bottom:1px solid rgba(255,255,255,0.06);
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:22px 8%;
+}
+
+.logo{
+display:flex;
+flex-direction:column;
+}
+
+.logo-main{
+font-size:30px;
+font-weight:900;
+letter-spacing:3px;
+
+background:linear-gradient(90deg,#7a7cff,#00ffc8);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.logo-sub{
+font-size:11px;
+letter-spacing:5px;
+color:#888;
+margin-top:-3px;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#bdbdbd;
+font-size:14px;
+transition:.3s;
+}
+
+nav a:hover{
+color:white;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:170px 8% 100px;
+}
+
+.badge{
+padding:12px 22px;
+border-radius:999px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+color:#c9c9c9;
+margin-bottom:30px;
+backdrop-filter:blur(20px);
+}
+
+.hero h1{
+font-size:82px;
+max-width:1100px;
+line-height:1.03;
+font-weight:900;
+}
+
+.gradient{
+background:linear-gradient(90deg,#7a7cff,#00ffc8);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:35px;
+color:#b3b3b3;
+max-width:950px;
+font-size:21px;
+line-height:1.9;
+}
+
+.buttons{
+margin-top:50px;
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.btn{
+padding:18px 34px;
+border-radius:16px;
+text-decoration:none;
+font-weight:700;
+transition:.35s;
+border:none;
+cursor:pointer;
+}
+
+.primary{
+background:linear-gradient(90deg,#7a7cff,#00ffc8);
+color:black;
+}
+
+.secondary{
+border:1px solid rgba(255,255,255,0.1);
+background:rgba(255,255,255,0.03);
+color:white;
+}
+
+/* MOCKUPS */
+
+.mockup-container{
+margin-top:90px;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.system-screen{
+width:430px;
+min-height:560px;
+border-radius:34px;
+overflow:hidden;
+position:relative;
+border:1px solid rgba(255,255,255,.06);
+box-shadow:0 30px 100px rgba(0,0,0,.55);
+animation:float 5s ease-in-out infinite;
+}
+
+.window-top{
+height:48px;
+background:rgba(255,255,255,.02);
+border-bottom:1px solid rgba(255,255,255,.05);
+display:flex;
+align-items:center;
+padding-left:18px;
+gap:8px;
+}
+
+.window-dot{
+width:10px;
+height:10px;
+border-radius:50%;
+background:#555;
+}
+
+.screen-content{
+padding:42px;
+}
+
+/* NUVIO */
+
+.nuvio-screen{
+background:linear-gradient(180deg,#f7f3f5,#efe8eb);
+color:#222;
+}
+
+.nuvio-logo{
+font-size:26px;
+font-weight:900;
+letter-spacing:4px;
+color:#2a2a2a;
+margin-bottom:35px;
+}
+
+.nuvio-screen h2{
+font-size:46px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.nuvio-screen p{
+color:#666;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.screen-form{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.screen-form input{
+height:62px;
+border-radius:18px;
+border:none;
+padding:0 22px;
+font-size:16px;
+outline:none;
+}
+
+.nuvio-screen input{
+background:white;
+border:1px solid rgba(0,0,0,.08);
+color:#222;
+}
+
+.nuvio-screen button{
+margin-top:8px;
+height:62px;
+border:none;
+border-radius:18px;
+background:linear-gradient(90deg,#d06ea6,#c767a0);
+color:white;
+font-weight:700;
+font-size:16px;
+cursor:pointer;
+}
+
+.feature-box{
+margin-top:30px;
+padding:22px;
+border-radius:22px;
+line-height:1.7;
+font-size:14px;
+}
+
+.nuvio-screen .feature-box{
+background:rgba(208,110,166,.08);
+color:#6e5b66;
+border:1px solid rgba(208,110,166,.12);
+}
+
+/* TATTOOFLOW */
+
+.tattoo-screen{
+background:linear-gradient(180deg,#120709,#080808);
+}
+
+.tattoo-logo{
+font-size:42px;
+font-weight:900;
+background:linear-gradient(90deg,#ffffff,#ff3a3a);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:30px;
+}
+
+.tattoo-screen h2{
+font-size:42px;
+line-height:1.1;
+margin-bottom:18px;
+}
+
+.tattoo-screen p{
+color:#999;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.screen-tabs{
+width:100%;
+height:62px;
+background:#161616;
+border-radius:18px;
+display:flex;
+padding:6px;
+margin-bottom:24px;
+}
+
+.tab{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:14px;
+color:#999;
+font-weight:600;
+}
+
+.tab.active{
+background:black;
+color:white;
+}
+
+.tattoo-screen input{
+background:#f0f2f7;
+color:#111;
+}
+
+.tattoo-btn{
+margin-top:10px;
+height:62px;
+border:none;
+border-radius:18px;
+background:#ef313b;
+color:white;
+font-weight:700;
+font-size:16px;
+cursor:pointer;
+}
+
+.tattoo-box{
+background:rgba(255,58,58,.08);
+color:#b78a8a;
+border:1px solid rgba(255,58,58,.12);
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 8%;
+}
+
+.section-title{
+font-size:56px;
+margin-bottom:20px;
+font-weight:900;
+}
+
+.section-sub{
+color:#aaaaaa;
+max-width:950px;
+line-height:1.9;
+margin-bottom:70px;
+font-size:18px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(360px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.04);
+border:1px solid rgba(255,255,255,0.06);
+border-radius:28px;
+padding:40px;
+backdrop-filter:blur(20px);
+}
+
+.card h3{
+font-size:36px;
+margin-bottom:18px;
+}
+
+.card p{
+color:#b5b5b5;
+line-height:1.9;
+margin-bottom:30px;
+}
+
+.card ul{
+list-style:none;
+}
+
+.card ul li{
+margin-bottom:14px;
+color:#dadada;
+line-height:1.7;
+}
+
+/* FORM */
+
+.form{
+margin-top:50px;
+display:grid;
+gap:20px;
+max-width:700px;
+}
+
+.form input,
+.form textarea{
+background:#101010;
+border:1px solid rgba(255,255,255,0.08);
+border-radius:18px;
+padding:20px;
+color:white;
+font-size:15px;
+outline:none;
+}
+
+.form textarea{
+resize:none;
+height:170px;
+}
+
+/* FOOTER */
+
+footer{
+padding:60px 8%;
+border-top:1px solid rgba(255,255,255,0.06);
+text-align:center;
+color:#8a8a8a;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:25px;
+bottom:25px;
+width:74px;
+height:74px;
+border-radius:50%;
+background:linear-gradient(180deg,#25D366,#15b851);
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+font-size:34px;
+box-shadow:0 15px 40px rgba(37,211,102,.4);
+z-index:9999;
+}
+
+/* ANIMATIONS */
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-12px);}
+100%{transform:translateY(0px);}
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+
+.mockup-container{
+flex-direction:column;
+align-items:center;
+}
+
+.system-screen{
+width:100%;
+max-width:500px;
+}
+
+.hero h1{
+font-size:54px;
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+display:none;
+}
+
+.section-title{
+font-size:38px;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.screen-content{
+padding:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="grid-bg"></div>
+
+<header>
+
+<div class="logo">
+
+<div class="logo-main">
+VORTEX LABS
+</div>
+
+<div class="logo-sub">
+PREMIUM SYSTEMS
+</div>
+
+</div>
+
+<nav>
+<a href="#projetos">Projetos</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="badge">
+Sistemas Premium • SaaS • IA • Open Finance • Automação
+</div>
+
+<h1>
+Criando plataformas modernas para empresas que querem <span class="gradient">liderar o futuro.</span>
+</h1>
+
+<p>
+Desenvolvimento de ERPs, plataformas SaaS, inteligência artificial, automações e sistemas premium para empresas que desejam escalar com tecnologia moderna.
+</p>
+
+<div class="buttons">
+
+<a href="#contato" class="btn primary">
+Quero um Sistema Personalizado
+</a>
+
+<a href="#projetos" class="btn secondary">
+Explorar Projetos
+</a>
+
+</div>
+
+<div class="mockup-container">
+
+<div class="system-screen nuvio-screen">
+
+<div class="window-top">
+<div class="window-dot"></div>
+<div class="window-dot"></div>
+<div class="window-dot"></div>
+</div>
+
+<div class="screen-content">
+
+<div class="nuvio-logo">
+NUVIO
+</div>
+
+<h2>
+Acesse sua clínica
+</h2>
+
+<p>
+Agenda inteligente, prontuário com IA e gestão moderna em um único sistema.
+</p>
+
+<div class="screen-form">
+
+<input type="email" placeholder="voce@clinica.com">
+
+<input type="password" placeholder="Sua senha">
+
+<button>
+Entrar no sistema →
+</button>
+
+</div>
+
+<div class="feature-box">
+Prontuário inteligente • IA terapêutica • Open Finance
+</div>
+
+</div>
+
+</div>
+
+<div class="system-screen tattoo-screen">
+
+<div class="window-top">
+<div class="window-dot"></div>
+<div class="window-dot"></div>
+<div class="window-dot"></div>
+</div>
+
+<div class="screen-content">
+
+<div class="tattoo-logo">
+TATTOOFLOW
+</div>
+
+<h2>
+Gestão profissional
+</h2>
+
+<p>
+Controle financeiro, agenda inteligente e operação completa do estúdio.
+</p>
+
+<div class="screen-tabs">
+
+<div class="tab active">
+Entrar
+</div>
+
+<div class="tab">
+Criar conta
+</div>
+
+</div>
+
+<div class="screen-form">
+
+<input type="email" placeholder="seuemail@studio.com">
+
+<input type="password" placeholder="Sua senha">
+
+<button class="tattoo-btn">
+Entrar
+</button>
+
+</div>
+
+<div class="feature-box tattoo-box">
+Agenda • Clientes • Financeiro • Comissões
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projetos">
+
+<h2 class="section-title">
+Projetos & Ecossistemas
+</h2>
+
+<p class="section-sub">
+Plataformas desenvolvidas para automatizar operações, integrar inteligência artificial e transformar empresas em ecossistemas modernos, escaláveis e altamente eficientes.
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Núvio</h3>
+
+<p>
+Ecossistema inteligente de gestão clínica, terapêutica e financeira criado para unir IA, automação, Open Finance e experiências premium em uma única plataforma moderna.
+</p>
+
+<ul>
+
+<li>✔ Prontuário inteligente com IA</li>
+<li>✔ IA para acompanhamento terapêutico</li>
+<li>✔ IA para análise comportamental</li>
+<li>✔ Evolução clínica automática</li>
+<li>✔ Registro de sessões por voz</li>
+<li>✔ Upload de áudio e vídeo</li>
+<li>✔ Transcrição automática</li>
+<li>✔ Resumos automáticos por IA</li>
+<li>✔ Agenda inteligente multi-profissional</li>
+<li>✔ Dashboard em tempo real</li>
+<li>✔ Fluxo de caixa automatizado</li>
+<li>✔ Emissão automática de NF-e</li>
+<li>✔ Conciliação bancária</li>
+<li>✔ Integração Open Finance</li>
+<li>✔ Gestão de clínicas e unidades</li>
+<li>✔ Plataforma SaaS escalável</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>TattooFlow</h3>
+
+<p>
+ERP premium criado exclusivamente para estúdios de tatuagem modernos, oferecendo controle operacional, financeiro e artístico em uma experiência sofisticada.
+</p>
+
+<ul>
+
+<li>✔ Agenda inteligente</li>
+<li>✔ Gestão de artistas</li>
+<li>✔ Cadastro completo de clientes</li>
+<li>✔ Histórico de sessões</li>
+<li>✔ Gestão financeira</li>
+<li>✔ Controle de fluxo de caixa</li>
+<li>✔ Gestão de comissões</li>
+<li>✔ Dashboard inteligente</li>
+<li>✔ Controle de pagamentos</li>
+<li>✔ Gestão de estoque</li>
+<li>✔ Upload de artes</li>
+<li>✔ Assinatura digital</li>
+<li>✔ Área exclusiva para clientes</li>
+<li>✔ Relatórios avançados</li>
+<li>✔ Sistema SaaS moderno</li>
+<li>✔ Experiência premium</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Sistemas Sob Demanda</h3>
+
+<p>
+Desenvolvimento personalizado de sistemas exclusivos para empresas que desejam automatizar processos e criar operações inteligentes.
+</p>
+
+<ul>
+
+<li>✔ ERP personalizado</li>
+<li>✔ CRM inteligente</li>
+<li>✔ Plataformas SaaS</li>
+<li>✔ Sistemas financeiros</li>
+<li>✔ Dashboards administrativos</li>
+<li>✔ Open Finance</li>
+<li>✔ Emissão de NF-e</li>
+<li>✔ Automação empresarial</li>
+<li>✔ Sistemas com IA</li>
+<li>✔ Integrações API</li>
+<li>✔ Aplicações modernas</li>
+<li>✔ Soluções exclusivas</li>
+<li>✔ Infraestrutura cloud</li>
+<li>✔ UX/UI premium</li>
+<li>✔ Arquitetura moderna</li>
+<li>✔ Desenvolvimento sob medida</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2 class="section-title">
+Vamos criar algo incrível?
+</h2>
+
+<p class="section-sub">
+Desenvolvimento de sistemas personalizados conforme a necessidade da sua empresa. Me apresente sua ideia e transformamos isso em uma plataforma poderosa.
+</p>
+
+<div class="buttons">
+
+<a href="https://wa.me/5511981052077" class="btn primary">
+Falar no WhatsApp
+</a>
+
+<a href="https://www.instagram.com/bavinha_/" class="btn secondary" target="_blank">
+Instagram
+</a>
+
+</div>
+
+<form class="form" onsubmit="sendWhats(event)">
+
+<input type="text" placeholder="Seu nome">
+
+<input type="email" placeholder="Seu e-mail">
+
+<input type="text" placeholder="Empresa">
+
+<textarea placeholder="Descreva o sistema ou plataforma que deseja desenvolver..."></textarea>
+
+<button class="btn primary" type="submit">
+Solicitar Orçamento
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+© 2026 VORTEX LABS • PREMIUM SYSTEMS
+
+<br><br>
+
+Dev. Arthur Bavaresco
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5511981052077">
+💬
+</a>
+
+<script>
+
+function sendWhats(event){
+
+event.preventDefault();
+
+const nome = document.querySelector('input[placeholder="Seu nome"]').value;
+
+const email = document.querySelector('input[placeholder="Seu e-mail"]').value;
+
+const empresa = document.querySelector('input[placeholder="Empresa"]').value;
+
+const projeto = document.querySelector('textarea').value;
+
+const mensagem =
+`🚀 NOVA SOLICITAÇÃO DE ORÇAMENTO
+
+👤 Nome: ${nome}
+
+📧 E-mail: ${email}
+
+🏢 Empresa: ${empresa}
+
+💻 Projeto:
+${projeto}`;
+
+const numero = "5511981052077";
+
+gtag('event', 'click_whatsapp', {
+event_category: 'engagement',
+event_label: 'botao_whatsapp'
+});
+
+clarity("set", "lead", "whatsapp");
+
+const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+
+window.open(url, '_blank');
+
+}
+
+</script>
+
+</body>
+</html>
